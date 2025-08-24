@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-family: "Poppins", sans-serif;
+}
+.top-header {
+  background-color: #064232;
+  color: #fff5f2;
+}
+.container {
+  width: 1320px;
+  margin: auto;
+}
+.nav-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 300;
+}
+h1 {
+  color: whitesmoke;
+}
+.menu {
+  list-style: none;
+  display: flex;
+}
+.menu-top a {
+  text-decoration: none;
+  color: #fff5f2;
+  display: block;
+  padding: 8px 6px;
+}
+.menu-top a:hover {
+  background-color: #568f87;
+}
+.nav-p {
+  background-color: #568f87;
+}
+.nav-s {
+  background-color: #f5babb;
+}
+.menu-main {
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  color: #064232;
+  font-weight: 500;
+}
+.menu-main > div:nth-child(1) {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.menu-main > div:nth-child(3) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.menu-s {
+  justify-content: space-between;
+  align-items: center;
+}
+.menu-nav-s a {
+  display: block;
+  text-decoration: none;
+  color: #064232;
+  padding: 16px 10px;
+  font-weight: 700;
+}
+.menu-nav-s a:hover {
+  background-color: #568f87;
+  color: #fff5f2;
+}
+.menu-search {
+  display: flex;
+  gap: 10px;
+}
+.menu-search input {
+  border: none;
+  padding: 4px 8px;
+  width: 300px;
+  border-radius: 30px;
+}
+.menu-search input:focus {
+  outline: none;
+  border-bottom: thin solid #568f87;
+}
+.icon {
+  font-size: 32px;
+}
+.banner {
+  background-image: url("starbucks-1281880_1920.jpg");
+  background-size: cover; /* Para que se ajuste al tamaño del div */
+  background-position: center; /* Centra la imagen */
+  background-repeat: no-repeat; /* Evita que se repita */
+  width: 100%;
+  height: 500px; /* Asigna altura para que se vea */
+  position: relative; /* Necesario para el overlay */
+  overflow: hidden;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.5) 30%,
+    transparent 70%
+  );
+  z-index: 1;
+}
+.banner-content {
+  color: white;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 100px;
+  position: relative; /* Para que esté por encima del overlay */
+  z-index: 2;
+}
+.banner-content h2 {
+  font-size: 40px;
+}
+.banner-content a {
+  text-decoration: none;
+  color: #064232;
+  background-color: #f5babb;
+  padding: 7px 16px;
+  border-radius: 30px;
+}
+.banner-content a:hover {
+  background-color: #568f87;
+  color: #f5babb;
+}
+.banner-content div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 20px;
+}
+.content-sections {
+	background-color: #fff5f2;
+}
+.card-prom {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 20px 0px;
+}
+.card-prom .item {
+	background-color: #f5babb;
+	border-radius: 20px;
+	padding: 5px 20px;
+	display: flex;
+	gap: 10px;
+	align-items: center;
+}
+.card-prom .item h3 {
+	font-size: 15px;
+}
